@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">TaskNote</string>
+
+    <!-- Navigation -->
+    <string name="nav_notes">Notes</string>
+    <string name="nav_tasks">Tasks</string>
+
+    <!-- Header & Search -->
+    <string name="search_placeholder_notes">Search notes…</string>
+    <string name="search_placeholder_tasks">Search tasks…</string>
+    <string name="cd_search_icon">Search</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="local_storage_badge">Saved on device</string>
+
+    <!-- Notes -->
+    <string name="action_new_note">New Note</string>
+    <string name="section_pinned">PINNED</string>
+    <string name="section_others">OTHER NOTES</string>
+    <string name="empty_notes_title">Capture your first thought</string>
+    <string name="empty_notes_subtitle">Jot down quick ideas, meeting snippets, or anything you want to remember.</string>
+    <string name="empty_search_notes_title">No matching notes</string>
+    <string name="empty_search_notes_subtitle">Try a different keyword or clear the search bar.</string>
+    <string name="note_title_hint">Title</string>
+    <string name="note_content_hint">Start writing…</string>
+    <string name="note_untitled">Untitled note</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_undo">Undo</string>
+    <string name="snackbar_note_deleted">Note deleted</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_pin_note">Pin note</string>
+    <string name="cd_unpin_note">Unpin note</string>
+    <string name="cd_delete_note">Delete note</string>
+    <string name="cd_color_swatch">Select note color %1$s</string>
+    <string name="label_note_color">Paper tint</string>
+
+    <!-- Tasks -->
+    <string name="action_new_task">New Task</string>
+    <string name="filter_all">All</string>
+    <string name="filter_active">Active</string>
+    <string name="filter_done">Done</string>
+    <string name="action_clear_done">Clear done</string>
+    <string name="empty_tasks_title">Nothing on your plate</string>
+    <string name="empty_tasks_subtitle">Add a task with a priority and optional due date to stay on track.</string>
+    <string name="empty_done_tasks_title">No completed tasks yet</string>
+    <string name="empty_done_tasks_subtitle">Check off active tasks as you finish them to see your progress.</string>
+    <string name="empty_search_tasks_title">No matching tasks</string>
+    <string name="empty_search_tasks_subtitle">Try adjusting your filter or search terms.</string>
+    <string name="task_sheet_new_title">New Task</string>
+    <string name="task_sheet_edit_title">Edit Task</string>
+    <string name="task_title_label">Task title</string>
+    <string name="task_title_placeholder">What needs to be done?</string>
+    <string name="task_desc_label">Details (optional)</string>
+    <string name="task_desc_placeholder">Add extra context or steps…</string>
+    <string name="task_priority_label">Priority</string>
+    <string name="priority_low">Low</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_high">High</string>
+    <string name="task_due_date_label">Due date</string>
+    <string name="task_pick_due_date">Set due date</string>
+    <string name="task_clear_due_date">Clear date</string>
+    <string name="task_overdue">Overdue</string>
+    <string name="task_today">Today</string>
+    <string name="task_tomorrow">Tomorrow</string>
+    <string name="snackbar_task_deleted">Task deleted</string>
+    <string name="snackbar_cleared_done">Cleared completed tasks</string>
+    <string name="cd_toggle_task">Toggle task completion</string>
+    <string name="cd_delete_task">Delete task</string>
+    <string name="cd_edit_task">Edit task</string>
+    <string name="tasks_progress_summary">%1$d of %2$d completed</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "TaskNote",
+  "description": "A clean, organized Android app for managing your daily tasks and personal notes with cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
